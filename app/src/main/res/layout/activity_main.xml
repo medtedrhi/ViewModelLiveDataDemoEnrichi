@@ -1,0 +1,20 @@
+<!-- This line starts the root vertical LinearLayout that holds all views on the screen. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:orientation="vertical" android:padding="24dp">
+
+    <!-- This TextView shows the current counter value from LiveData. -->
+    <TextView android:id="@+id/tvCount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="24dp" android:text="0" android:textSize="48sp" android:textStyle="bold" />
+
+    <!-- This button asks the ViewModel to increase the counter using setValue on the main thread. -->
+    <Button android:id="@+id/btnIncrement" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:text="Increment" />
+
+    <!-- This button asks the ViewModel to decrease the counter using setValue on the main thread. -->
+    <Button android:id="@+id/btnDecrement" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:text="Decrement" />
+
+    <!-- This button asks the ViewModel to put the counter back to zero. -->
+    <Button android:id="@+id/btnReset" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:text="Reset" />
+
+    <!-- This button asks the ViewModel to increase the counter from a background thread using postValue. -->
+    <Button android:id="@+id/btnBackgroundIncrement" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Background Increment" />
+
+<!-- This line ends the root LinearLayout. -->
+</LinearLayout>

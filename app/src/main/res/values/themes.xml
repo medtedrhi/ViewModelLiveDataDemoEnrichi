@@ -1,0 +1,18 @@
+<!-- This line starts the resources file that stores the app theme. -->
+<resources>
+    <!-- This line defines the app theme used by AndroidManifest.xml. -->
+    <style name="Theme.ViewModelLiveDataDemoEnrichi" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <!-- This line removes the default title bar for a simpler demo screen. -->
+        <item name="android:windowNoTitle">true</item>
+        <!-- This line removes the AppCompat action bar because the layout already fills the screen. -->
+        <item name="windowActionBar">false</item>
+        <!-- This line sets the primary color used by AppCompat widgets. -->
+        <item name="colorPrimary">#2E7D32</item>
+        <!-- This line sets the darker primary color used on older Android versions. -->
+        <item name="colorPrimaryDark">#1B5E20</item>
+        <!-- This line sets the accent color used by buttons and selected controls. -->
+        <item name="colorAccent">#1565C0</item>
+    <!-- This line ends the app theme. -->
+    </style>
+<!-- This line ends the resources file. -->
+</resources>

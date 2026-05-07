@@ -1,0 +1,29 @@
+<!-- This line begins the Android manifest file, which describes the app to Android. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- This line begins the application section and sets app-wide backup, label, RTL, and theme values. -->
+    <application android:allowBackup="true" android:label="@string/app_name" android:supportsRtl="true" android:theme="@style/Theme.ViewModelLiveDataDemoEnrichi">
+
+        <!-- This line declares MainActivity as the launcher Activity and allows Android to launch it from outside the app. -->
+        <activity android:name=".MainActivity" android:exported="true">
+
+            <!-- This line starts the launcher intent filter that makes the Activity open from the app icon. -->
+            <intent-filter>
+
+                <!-- This line says MainActivity is the first screen that opens when the app launches. -->
+                <action android:name="android.intent.action.MAIN" />
+
+                <!-- This line says MainActivity should appear in the device launcher. -->
+                <category android:name="android.intent.category.LAUNCHER" />
+
+            <!-- This line ends the launcher intent filter. -->
+            </intent-filter>
+
+        <!-- This line ends the MainActivity declaration. -->
+        </activity>
+
+    <!-- This line ends the application section. -->
+    </application>
+
+<!-- This line ends the Android manifest file. -->
+</manifest>

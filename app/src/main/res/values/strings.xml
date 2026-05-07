@@ -1,0 +1,6 @@
+<!-- This line starts the resources file that stores text values used by the app. -->
+<resources>
+    <!-- This line defines the app name shown by Android. -->
+    <string name="app_name">ViewModelLiveDataDemoEnrichi</string>
+<!-- This line ends the resources file. -->
+</resources>
